@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Your Favorites | Recipe Finder
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="logo" href="index.html">
+    <span class="logo-mark">
+     R
+    </span>
+    recipe
+    <span>
+     finder
+    </span>
+   </a>
+   <nav aria-label="Main navigation" class="main-nav" id="mainNav">
+    <a href="index.html">
+     Home
+    </a>
+    <a href="explore.html">
+     Explore
+    </a>
+    <a class="active" href="favorites.html">
+     Favorites
+     <span class="favorite-count" id="favoriteCount">
+      0
+     </span>
+    </a>
+    <a href="feedback.php">
+     Feedback
+    </a>
+   </nav>
+   <a class="header-cta" href="explore.html">
+    Find a recipe
+    <span>
+     &nearrow;
+    </span>
+   </a>
+   <button type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false" class="menu-toggle" id="menuToggle">
+    ☰
+   </button>
+  </header>
+  <main class="section-wrap page-main">
+   <div class="page-intro">
+    <p class="eyebrow">
+     SAVED WITH LOVE
+    </p>
+    <h1>
+     Your
+     <em>
+      favorites
+     </em>
+    </h1>
+    <p>
+     Your personal collection of recipes to make again and again.
+    </p>
+   </div>
+   <div class="recipe-grid" id="favoriteRecipes">
+   </div>
+  </main>
+  <footer class="site-footer">
+   <a class="logo" href="index.html">
+    <span class="logo-mark">
+     R
+    </span>
+    recipe
+    <span>
+     finder
+    </span>
+   </a>
+   <p>
+    Made for the love of good food.
+   </p>
+   <span>
+    &copy; 2026 Recipe Finder
+   </span>
+  </footer>
+  <script src="js/recipes.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>

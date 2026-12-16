@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Explore Recipes | Recipe Finder
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="css/style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <a class="logo" href="index.html">
+    <span class="logo-mark">
+     R
+    </span>
+    recipe
+    <span>
+     finder
+    </span>
+   </a>
+   <nav aria-label="Main navigation" class="main-nav" id="mainNav">
+    <a href="index.html">
+     Home
+    </a>
+    <a class="active" href="explore.html">
+     Explore
+    </a>
+    <a href="favorites.html">
+     Favorites
+     <span class="favorite-count" id="favoriteCount">
+      0
+     </span>
+    </a>
+    <a href="feedback.php">
+     Feedback
+    </a>
+   </nav>
+   <a class="header-cta" href="explore.html">
+    Find a recipe
+    <span>
+     &nearrow;
+    </span>
+   </a>
+   <button type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false" class="menu-toggle" id="menuToggle">
+    ☰
+   </button>
+  </header>
+  <main class="section-wrap page-main">
+   <div class="page-intro">
+    <p class="eyebrow">
+     YOUR NEXT FAVORITE MEAL
+    </p>
+    <h1>
+     Explore
+     <em>
+      recipes
+     </em>
+    </h1>
+    <p>
+     Browse something delicious, from easy breakfasts to sweet little treats.
+    </p>
+   </div>
+   <div class="filter-bar">
+    <input aria-label="Search recipes" id="recipeSearch" placeholder="Search by recipe or ingredient..." type="search"/>
+    <select aria-label="Filter by category" id="categoryFilter">
+     <option value="All">
+      All categories
+     </option>
+     <option>
+      Breakfast
+     </option>
+     <option>
+      Lunch
+     </option>
+     <option>
+      Dinner
+     </option>
+     <option>
+      Desserts
+     </option>
+     <option>
+      Drinks
+     </option>
+     <option>
+      Healthy
+     </option>
+    </select>
+   </div>
+   <p class="results-label" id="resultsLabel">
+   </p>
+   <div class="recipe-grid" id="allRecipes">
+   </div>
+  </main>
+  <footer class="site-footer">
+   <a class="logo" href="index.html">
+    <span class="logo-mark">
+     R
+    </span>
+    recipe
+    <span>
+     finder
+    </span>
+   </a>
+   <p>
+    Made for the love of good food.
+   </p>
+   <span>
+    &copy; 2026 Recipe Finder
+   </span>
+  </footer>
+  <script src="js/recipes.js">
+  </script>
+  <script src="js/main.js">
+  </script>
+ </body>
+</html>
