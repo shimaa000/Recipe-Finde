@@ -2,7 +2,7 @@
 
 A simple and elegant recipe browsing website that helps users discover recipes and explore different meals.
 
-# Features
+## Features
 - Browse recipes by category.
 - Search for recipes.
 - View recipe details, ingredients, and instructions.
